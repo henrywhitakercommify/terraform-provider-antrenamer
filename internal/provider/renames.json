@@ -1,0 +1,57 @@
+[
+  {
+    "resources": ["cr", "container_registry"],
+    "replacements": {
+      "acr": "cr"
+    }
+  },
+  {
+    "resources": ["id", "user_addigned_idnetity"],
+    "replacements": {
+      "uai": "id"
+    }
+  },
+  {
+    "resources": ["egtp", "eventgrid_topic"],
+    "replacements": {
+      "egt": "egtp"
+    }
+  },
+  {
+    "resources": ["appcs"],
+    "replacements": {
+      "appcg": "appcs"
+    }
+  },
+  {
+    "resources": ["sigr", "signalr_service"],
+    "replacements": {
+      "sgnlr": "sigr"
+    }
+  },
+  {
+    "resources": ["sqldb"],
+    "replacements": {
+      "sql": "sqldb"
+    }
+  },
+  {
+    "resources": ["cosmos"],
+    "replacements": {
+      "cospos": "cosmos"
+    }
+  },
+  {
+    "resources": ["pas"],
+    "replacements": {
+      "ra": "pas"
+    }
+  },
+  {
+    "resources": ["fdfp", "frontdoor_firewall_policy"],
+    "replacements": {
+      "fdfw": "fdfp",
+      "-": ""
+    }
+  }
+]
