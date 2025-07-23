@@ -1,5 +1,3 @@
-// Copyright (c) HashiCorp, Inc.
-
 // Package provider
 package provider
 
